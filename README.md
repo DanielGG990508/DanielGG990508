@@ -7,7 +7,7 @@
 
 <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"></a>
 
-🌱 Actualmente me encuentro desarrollando para Grupo Salinas en python y AWS lambdas
+🌱 Actualmente me encuentro desarrollando en python y AWS lambdas
 🤔 Me encuentro mejorando mi nivel de ingles y desarrollando mis habilidades blandas
 
 <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"></a>
